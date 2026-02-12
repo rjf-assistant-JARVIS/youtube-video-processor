@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>YouTube Video Transcripts &amp; Audio</title>
+    <link>https://rjf-assistant-JARVIS.github.io/youtube-video-processor/</link>
+    <description>Audio and transcripts from YouTube videos.</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>en</language>
+    <lastBuildDate>Thu, 12 Feb 2026 04:30:03 +0000</lastBuildDate>
+    <item>
+      <title>Gordie Howe bridge resolution expected after Carney speaks with Trump</title>
+      <link>https://youtu.be/GoXBKtU8rtA?si=LVjzHr1B9Vl6mNr8</link>
+      <description>In national news tonight, Prime Minister Mark Carney says the situation will be resolved
+after he spoke with Donald Trump about his latest threat against Canada. The U.S. president
+is threatening to block the opening of a major new trade corridor connecting Windsor and Detroit
+if America isn't compensated.
+This is a great example of cooperation between our countries.
+Look forward to it opening.
+Speaking about the new $6.4 billion Gordy Howe International Bridge,
+Mark Carney is defusing the tensi...</description>
+      <guid isPermaLink="false">https://youtu.be/GoXBKtU8rtA?si=LVjzHr1B9Vl6mNr8</guid>
+      <enclosure url="https://docs.google.com/uc?export=download&amp;id=YOUR_AUDIO_FILE_ID_FOR_GoXBKtU8rtA" length="0" type="audio/mpeg"/>
+      <pubDate>Thu, 12 Feb 2026 04:29:23 +0000</pubDate>
+    </item>
+  </channel>
+</rss>
